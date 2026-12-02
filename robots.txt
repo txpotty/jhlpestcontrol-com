@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jhlpestcontrol.com/sitemap.xml
